@@ -36,6 +36,8 @@ The content grows alongside my learning progress, from basic concepts to more ad
 - Generics
 - Advanced Dart Concepts
 
+---
+
 ## Repository Structure
 
 ```text
