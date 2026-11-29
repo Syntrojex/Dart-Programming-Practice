@@ -1,5 +1,15 @@
 # Dart Programming Practice
 
+<p align="center">
+  <img src="https://img.shields.io/badge/Dart-Programming-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart Programming">
+  <img src="https://img.shields.io/badge/Focus-Learning%20%26%20Practice-2ea44f?style=for-the-badge" alt="Learning and Practice">
+  <img src="https://img.shields.io/badge/Repository-Personal%20Journey-8A2BE2?style=for-the-badge" alt="Personal Journey">
+  <br>
+  <img src="https://img.shields.io/github/last-commit/Syntrojex/Dart-Programming-Practise?style=flat-square&logo=github&label=Last%20Updated" alt="Last Commit">
+  <img src="https://img.shields.io/github/stars/Syntrojex/Dart-Programming-Practise?style=flat-square&logo=github&label=Stars" alt="GitHub Stars">
+  <img src="https://img.shields.io/github/forks/Syntrojex/Dart-Programming-Practise?style=flat-square&logo=github&label=Forks" alt="GitHub Forks">
+</p>
+
 A collection of coding exercises, examples, and implementations created throughout my journey of learning Dart.
 
 This repository documents my hands-on practice as I explore Dart's syntax, programming concepts, problem-solving techniques, collections, Object-Oriented Programming, and other language features.
@@ -52,6 +62,7 @@ Dart-Programming-Practise/
 ├── 17-File-Handling/
 ├── 18-Generics/
 ├── 19-Advanced-Dart/
+├── 20-Practical-Projects/
 │
 └── README.md
 ```
