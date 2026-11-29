@@ -1,4 +1,4 @@
-# Dart Programming Practice
+<h1 align="center">Dart Programming Practice</h1>
 
 <p align="center">
   <img src="https://img.shields.io/badge/Dart-Programming-0175C2?style=for-the-badge&logo=dart&logoColor=white" alt="Dart Programming">
@@ -31,7 +31,6 @@ The content grows alongside my learning progress, from basic concepts to more ad
 - File Handling
 - Generics
 - Advanced Dart Concepts
-- Practical Projects
 
 ## Repository Structure
 
@@ -58,7 +57,6 @@ Dart-Programming-Practise/
 ├── 17-File-Handling/
 ├── 18-Generics/
 ├── 19-Advanced-Dart/
-├── 20-Practical-Projects/
 │
 └── README.md
 ```
