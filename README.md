@@ -10,11 +10,15 @@ A collection of coding exercises, examples, and implementations created througho
 
 This repository documents my hands-on practice as I explore Dart's syntax, programming concepts, problem-solving techniques, collections, Object-Oriented Programming, and other language features.
 
+---
+
 ## About
 
 This repository is a personal record of my Dart learning journey. It contains the code I write while learning new concepts, experimenting with language features, and practising programming techniques.
 
 The content grows alongside my learning progress, from basic concepts to more advanced topics.
+
+---
 
 ## Topics
 
@@ -61,12 +65,16 @@ Dart-Programming-Practise/
 └── README.md
 ```
 
+---
+
 ## Purpose
 
 - Keep track of my progress while learning Dart.
 - Practise concepts through actual code.
 - Experiment with different approaches and language features.
 - Build a personal reference for future revision.
+
+---
 
 ## Resources
 
@@ -78,6 +86,7 @@ Dart-Programming-Practise/
 
 <p align="center">
   <strong>Built with curiosity, consistency, and code.</strong>
-  <br><br>
-  <sub>Part of my continuous learning journey at <a href="https://github.com/Syntrojex">Syntrojex</a>.</sub>
+  <br>
+  Part of my continuous learning journey at
+  <a href="https://github.com/Syntrojex"><strong>Syntrojex</strong></a>.
 </p>
